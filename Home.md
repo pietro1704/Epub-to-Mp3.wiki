@@ -1,17 +1,6 @@
-# Epub to MP3 — Wiki
+# EPUB to MP3 Converter Wiki
 
-Convert EPUB/PDF ebooks into MP3 audiobooks using neural TTS engines.
+- [English](Home-en)
+- [Português do Brasil](Home-pt-BR)
 
-**Live demo**: https://huggingface.co/spaces/pi1704/epub-to-mp3
-
----
-
-## Pages
-
-- [[Installation]]
-- [[CLI Usage]]
-- [[Web Server & API]]
-- [[TTS Engines]]
-- [[Configuration]]
-- [[Architecture]]
-- [[Contributing]]
+These pages are generated from [`docs/wiki/`](https://github.com/pietro1704/Epub-to-Mp3/blob/master/docs/wiki/README.md) in the repository.
